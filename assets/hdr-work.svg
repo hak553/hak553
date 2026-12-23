@@ -1,0 +1,6 @@
+<svg width="900" height="72" viewBox="0 0 900 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="450" y="20" text-anchor="middle" fill="#b39671" font-family="Consolas, monospace" font-size="10.5" letter-spacing="4">SELECTED WORK</text>
+  <text x="450" y="54" text-anchor="middle" fill="#f3ede4" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="0.5">Featured Projects</text>
+  <circle cx="292" cy="44" r="2.5" fill="#d4b996"/>
+  <circle cx="608" cy="44" r="2.5" fill="#d4b996"/>
+</svg>

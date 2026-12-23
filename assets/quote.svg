@@ -1,0 +1,22 @@
+<svg width="900" height="146" viewBox="0 0 900 146" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="899" height="142" fill="#0d0d0e" stroke="#2a241d" stroke-width="1"/>
+  <rect x="0" y="140" width="900" height="3" fill="#d4b996"/>
+
+  <text x="48" y="60" fill="#f3ede4" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24">
+    “From normal human to code editor — I build what I imagine.”
+  </text>
+  <text x="48" y="92" fill="#d4b996" font-family="Consolas, monospace" font-size="10.5" letter-spacing="3" font-weight="600">
+    MVPJOKER  ·  UNITY / C#  ·  FLUTTER / DART
+  </text>
+  <text x="48" y="118" fill="#776f65" font-family="Consolas, monospace" font-size="11.5">
+    Clean logic underneath, thoughtful design on the surface.
+  </text>
+
+  <!-- Minimal geometric mark -->
+  <g transform="translate(780, 71)" opacity="0.82">
+    <circle cx="0" cy="0" r="44" stroke="#6e5c45" stroke-width="1.6" fill="none"/>
+    <path d="M 28 -33 A 43 43 0 0 1 28 33" stroke="#efe3cf" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M-14 -10 L-2 0 L-14 10" stroke="#d4b996" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <line x1="4" y1="10" x2="18" y2="10" stroke="#d4b996" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+</svg>

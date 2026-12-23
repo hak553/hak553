@@ -1,0 +1,26 @@
+<svg width="900" height="122" viewBox="0 0 900 122" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="899" height="118" fill="#0d0d0e" stroke="#2a241d" stroke-width="1"/>
+  <rect x="0" y="116" width="900" height="3" fill="#d4b996"/>
+
+  <line x1="180" y1="22" x2="180" y2="94" stroke="#241f19" stroke-width="1"/>
+  <line x1="360" y1="22" x2="360" y2="94" stroke="#241f19" stroke-width="1"/>
+  <line x1="540" y1="22" x2="540" y2="94" stroke="#241f19" stroke-width="1"/>
+  <line x1="720" y1="22" x2="720" y2="94" stroke="#241f19" stroke-width="1"/>
+
+  <text x="90" y="38" text-anchor="middle" fill="#a89070" font-family="Consolas, monospace" font-size="10" letter-spacing="2">PUBLIC REPOS</text>
+  <text x="90" y="80" text-anchor="middle" fill="#f3ede4" font-family="Georgia, 'Times New Roman', serif" font-size="34">05</text>
+
+  <text x="270" y="38" text-anchor="middle" fill="#a89070" font-family="Consolas, monospace" font-size="10" letter-spacing="2">CORE ENGINES</text>
+  <text x="270" y="76" text-anchor="middle" fill="#f3ede4" font-family="Georgia, 'Times New Roman', serif" font-size="22">Unity · Flutter</text>
+
+  <text x="450" y="38" text-anchor="middle" fill="#a89070" font-family="Consolas, monospace" font-size="10" letter-spacing="2">LANGUAGES</text>
+  <text x="450" y="76" text-anchor="middle" fill="#f3ede4" font-family="Georgia, 'Times New Roman', serif" font-size="22">C# · Dart · C++</text>
+
+  <text x="630" y="38" text-anchor="middle" fill="#a89070" font-family="Consolas, monospace" font-size="10" letter-spacing="2">BASED IN</text>
+  <text x="630" y="77" text-anchor="middle" fill="#f3ede4" font-family="Georgia, 'Times New Roman', serif" font-size="24">Iraq</text>
+
+  <text x="810" y="38" text-anchor="middle" fill="#a89070" font-family="Consolas, monospace" font-size="10" letter-spacing="2">ON GITHUB SINCE</text>
+  <text x="810" y="78" text-anchor="middle" fill="#f3ede4" font-family="Georgia, 'Times New Roman', serif" font-size="28">2020</text>
+
+  <text x="22" y="108" fill="#635b51" font-family="Consolas, monospace" font-size="9.5" letter-spacing="1.5">HAK553 · UPDATED DEC 2026</text>
+</svg>
