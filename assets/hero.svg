@@ -27,7 +27,7 @@
   <!-- Subtle cinematic horizon line & coordinates -->
   <line x1="60" y1="44" x2="840" y2="44" stroke="rgba(212,185,150,0.14)" stroke-width="1"/>
   <text x="64" y="34" fill="#a89070" font-family="Consolas, monospace" font-size="10" letter-spacing="3.5">HAK553  //  PROFILE DOSSIER</text>
-  <text x="836" y="34" text-anchor="end" fill="#6f6559" font-family="Consolas, monospace" font-size="10" letter-spacing="2.5">BAGHDAD · IRAQ  ·  EST. 2020</text>
+  <text x="836" y="34" text-anchor="end" fill="#6f6559" font-family="Consolas, monospace" font-size="10" letter-spacing="2.5">IRAQ  ·  EST. 2020</text>
 
   <!-- Main serif identity matching portrait mood -->
   <text x="64" y="138" fill="#f3ede4" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="400" letter-spacing="1.5">mvpJoKeR<tspan fill="#d4b996">.</tspan></text>

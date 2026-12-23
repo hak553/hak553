@@ -71,7 +71,7 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=hak553&show_icons=true&hide_border=true&bg_color=0d0d0e&title_color=d4b996&icon_color=d4b996&text_color=b8b0a5" alt="GitHub Stats" height="150" />
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hak553&layout=compact&hide_border=true&bg_color=0d0d0e&title_color=d4b996&text_color=b8b0a5" alt="Top Languages" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hak553&layout=compact&hide=cmake,c,html,swift&hide_border=true&bg_color=0d0d0e&title_color=d4b996&text_color=b8b0a5" alt="Top Languages" height="150" />
 
 <br/><br/>
 
